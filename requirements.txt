@@ -1,0 +1,6 @@
+pyTelegramBotAPI
+requests
+reportlab
+arabic-reshaper
+python-bidi
+flask
